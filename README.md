@@ -1,6 +1,8 @@
 # wxFluid
 FluidSynth based SoundFont synthesizer with RTP-MIDI and Network MIDI 2.0 support. It has been written to run under Raspberry Pi OS, Windows and macOS.
 
+**IMPORTANT : wxFluid V4.0 has a completely new user interface, to allow direct level and balance mixing on the 16 channels and easier presets selection. The screenshots below need to be updated (sorry for being lazy for now...)**
+
 <img width="967" height="290" alt="MainWindow" src="https://github.com/user-attachments/assets/a62d5fe3-d378-49a3-9ca7-4b249acfccb5" />
 
 <img width="1268" height="670" alt="macOS" src="https://github.com/user-attachments/assets/d43432bc-2a53-4078-a7ad-e68282f626aa" />
