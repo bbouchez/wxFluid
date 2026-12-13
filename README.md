@@ -3,12 +3,6 @@ FluidSynth based SoundFont synthesizer with RTP-MIDI and Network MIDI 2.0 suppor
 
 **IMPORTANT : wxFluid V4.0 has a completely new user interface, to allow direct level and balance mixing on the 16 channels and easier presets selection. The screenshots below need to be updated (sorry for being lazy for now...)**
 
-<img width="967" height="290" alt="MainWindow" src="https://github.com/user-attachments/assets/a62d5fe3-d378-49a3-9ca7-4b249acfccb5" />
-
-<img width="1268" height="670" alt="macOS" src="https://github.com/user-attachments/assets/d43432bc-2a53-4078-a7ad-e68282f626aa" />
-
-![1774858849629](https://github.com/user-attachments/assets/81a31a14-5215-41ba-b6fc-09d8997d7346)
-
 
 ## Installing wxFluid
 ### Windows
@@ -74,10 +68,6 @@ To load a SoundFont, click on "Configure SoundFont / Preset" button the main win
 <img width="850" height="473" alt="SoundFontSlot" src="https://github.com/user-attachments/assets/b4081ed3-facc-4f8c-959a-ae6fbf4c27ca" />
 
 You can either double-click on a slot or left-click on a slot then click on "Load SoundFont in slot" to choose the SoundFont you want to use for a given slot.
-
-Once the SoundFonts are assigned to the various slots, click on the "Presets" tab to choose which preset you want to assign to each MIDI channel.
-
-<img width="850" height="473" alt="Presets" src="https://github.com/user-attachments/assets/beab9a31-f8c1-4ba3-b9c5-ef265f0ec098" />
 
 - Select first the SoundFont you want to use for the MIDI channel by clicking on the cell to display the list of available SoundFonts. Multiple MIDI channels can use the same SoundFont if the SoundFont contains multiple presets
 - Enter the bank MSB/LSB (you can also enter a bank number in the form of a value from 0 to 16384)
