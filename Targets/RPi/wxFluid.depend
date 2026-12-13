@@ -3884,12 +3884,12 @@
 	"wx/wxprec.h"
 	"wx/wx.h"
 
-1787946096 source:/home/benoit/MIDI20/Projects/wxApps/NetUMP/NetUMP.cpp
+1788592916 source:/home/benoit/MIDI20/Projects/wxApps/NetUMP/NetUMP.cpp
 	"NetUMP.h"
 	"SystemSleep.h"
 	<stdio.h>
 
-1787945700 /home/benoit/MIDI20/Projects/wxApps/NetUMP/NetUMP.h
+1788592916 /home/benoit/MIDI20/Projects/wxApps/NetUMP/NetUMP.h
 	"network.h"
 	<string.h>
 	<stdint.h>
@@ -3967,7 +3967,7 @@
 	<netinet/in.h>
 	<arpa/inet.h>
 
-1781338859 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/SynthClass.h
+1791218459 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/SynthClass.h
 	"wx/wxprec.h"
 	"wx/wx.h"
 	"/opt/local/include/fluidsynth.h"
@@ -3980,7 +3980,7 @@
 	"CThread.h"
 	"SystemSleep.h"
 
-1781271408 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidAppConfig.h
+1791096880 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidAppConfig.h
 
 1774854878 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/MIDIConfigurationDialog.cpp
 	"MIDIConfigurationDialog.h"
@@ -4021,7 +4021,7 @@
 	<wx/radiobox.h>
 	<wx/statbox.h>
 
-1775208677 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/PresetConfigFile.cpp
+1796503563 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/PresetConfigFile.cpp
 	<stdio.h>
 	<wx/xml/xml.h>
 	"SynthClass.h"
@@ -4029,7 +4029,7 @@
 1781541947 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/PropertiesForm.cpp
 	"PropertiesForm.h"
 
-1788542320 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/SynthClass.cpp
+1796571861 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/SynthClass.cpp
 	"SynthClass.h"
 	"UMP_Transcoder.h"
 
@@ -4143,16 +4143,17 @@
 	"wxFluidFontSelectorForm.h"
 	"SynthClass.h"
 
-1788380080 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidApp.cpp
+1796979985 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidApp.cpp
 	"wxFluidApp.h"
 	"wxFluidMainFrame.h"
 	"network.h"
+	"wxsqlite3.h"
 
 1775120168 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidApp.h
 	"wx/wxprec.h"
 	"wx/wx.h"
 
-1781335372 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidMainFrame.h
+1791143999 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidMainFrame.h
 	"wx/wxprec.h"
 	"wx/wx.h"
 	"wxFluidAppConfig.h"
@@ -4160,7 +4161,7 @@
 	"VirtualKeyboard.h"
 	"wxAnimKnob.h"
 	"wxOnOffBitmapButton.h"
-	"KnobControllers.h"
+	"InternalFXControl.h"
 
 1774854878 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/KnobControllers.h
 	"wx/wxprec.h"
@@ -4169,7 +4170,7 @@
 	"SynthClass.h"
 	"wxAnimKnob.h"
 
-1781542009 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidMainFrame.cpp
+1791143999 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxFluidMainFrame.cpp
 	"wxFluidMainFrame.h"
 	"wxFluidApp.h"
 	"fluidsynth.h"
@@ -4301,4 +4302,812 @@
 	<fcntl.h>
 	<errno.h>
 	<math.h>
+
+1796147380 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/ConfigurationForms.cpp
+	"ConfigurationForms.h"
+
+1796147380 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/ConfigurationForms.h
+	<wx/artprov.h>
+	<wx/xrc/xmlres.h>
+	<wx/string.h>
+	<wx/stattext.h>
+	<wx/gdicmn.h>
+	<wx/font.h>
+	<wx/colour.h>
+	<wx/settings.h>
+	<wx/choice.h>
+	<wx/textctrl.h>
+	<wx/checkbox.h>
+	<wx/sizer.h>
+	<wx/button.h>
+	<wx/bitmap.h>
+	<wx/image.h>
+	<wx/icon.h>
+	<wx/dialog.h>
+	<wx/spinctrl.h>
+	<wx/statbox.h>
+	<wx/radiobox.h>
+
+1791141415 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/VirtualKeyboardForms.cpp
+	"VirtualKeyboardForms.h"
+
+1791141415 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/VirtualKeyboardForms.h
+	<wx/artprov.h>
+	<wx/xrc/xmlres.h>
+	<wx/panel.h>
+	<wx/gdicmn.h>
+	<wx/font.h>
+	<wx/colour.h>
+	<wx/settings.h>
+	<wx/string.h>
+	<wx/stattext.h>
+	<wx/spinctrl.h>
+	<wx/choice.h>
+	<wx/sizer.h>
+	<wx/frame.h>
+
+1791217777 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidFontSelectorForm.cpp
+	"wxFluidFontSelectorForm.h"
+
+1791217777 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidFontSelectorForm.h
+	<wx/artprov.h>
+	<wx/xrc/xmlres.h>
+	<wx/colour.h>
+	<wx/settings.h>
+	<wx/string.h>
+	<wx/font.h>
+	<wx/grid.h>
+	<wx/gdicmn.h>
+	<wx/button.h>
+	<wx/bitmap.h>
+	<wx/image.h>
+	<wx/icon.h>
+	<wx/sizer.h>
+	<wx/panel.h>
+	<wx/notebook.h>
+	<wx/dialog.h>
+
+1781380649 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/AudioConfigurationDialog.cpp
+	"AudioConfigurationDialog.h"
+	"RtAudio.h"
+	<alsa/asoundlib.h>
+
+1791141784 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/AudioConfigurationDialog.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"ConfigurationForms.h"
+	"SynthClass.h"
+
+1791214256 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidMainForms.cpp
+	"wxFluidMainForms.h"
+
+1791211184 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidMainForms.h
+	<wx/artprov.h>
+	<wx/xrc/xmlres.h>
+	<wx/string.h>
+	<wx/bitmap.h>
+	<wx/image.h>
+	<wx/icon.h>
+	<wx/menu.h>
+	<wx/gdicmn.h>
+	<wx/font.h>
+	<wx/colour.h>
+	<wx/settings.h>
+	<wx/statbmp.h>
+	<wx/stattext.h>
+	<wx/choice.h>
+	<wx/textctrl.h>
+	<wx/sizer.h>
+	<wx/statbox.h>
+	<wx/button.h>
+	<wx/statusbr.h>
+	<wx/timer.h>
+	<wx/frame.h>
+	<wx/dialog.h>
+
+1774854878 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/MIDIConfigurationDialog.cpp
+	"MIDIConfigurationDialog.h"
+	"RtMidi.h"
+	<sys/socket.h>
+	<netinet/in.h>
+	<arpa/inet.h>
+	<sys/socket.h>
+	<netinet/in.h>
+	<arpa/inet.h>
+
+1791141844 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/MIDIConfigurationDialog.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"ConfigurationForms.h"
+	"SynthClass.h"
+
+1791217991 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/SFPresetManager.cpp
+	"SFPresetManager.h"
+
+1791217991 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/SFPresetManager.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"wxFluidFontSelectorForm.h"
+	"SynthClass.h"
+
+1774855560 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/VirtualKeyboard.cpp
+	"VirtualKeyboard.h"
+
+1774855560 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/VirtualKeyboard.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"VirtualKeyboardForms.h"
+	"SynthClass.h"
+
+1791143855 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/InternalFXControl.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"wxFluidFXControlForms.h"
+	"wxAnimKnob.h"
+	"wxOnOffBitmapButton.h"
+	"SynthClass.h"
+
+1791182101 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidFXControlForms.h
+	<wx/artprov.h>
+	<wx/xrc/xmlres.h>
+	<wx/bitmap.h>
+	<wx/image.h>
+	<wx/icon.h>
+	<wx/statbmp.h>
+	<wx/gdicmn.h>
+	<wx/font.h>
+	<wx/colour.h>
+	<wx/settings.h>
+	<wx/string.h>
+	<wx/sizer.h>
+	<wx/frame.h>
+
+1791182101 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/Builder/wxFluidFXControlForms.cpp
+	"wxFluidFXControlForms.h"
+
+1791182296 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/InternalFXControl.cpp
+	"InternalFXControl.h"
+
+1796576783 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/wxFluidMainFrame.h
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"wxFluidAppConfig.h"
+	"wxFluidMainForms.h"
+	"VirtualKeyboard.h"
+	"wxAnimKnob.h"
+	"wxOnOffBitmapButton.h"
+	"InternalFXControl.h"
+	"wxSimpleLinearController.h"
+
+1791185541 /home/benoit/SDK/wxIndustrialControls/wxSimpleLinearController.h
+
+1796984083 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/Forms/wxFluidMainFrame.cpp
+	"wxFluidMainFrame.h"
+	"wxFluidApp.h"
+	"fluidsynth.h"
+	"rtaudio.h"
+	"AudioConfigurationDialog.h"
+	"MIDIConfigurationDialog.h"
+	"SynthClass.h"
+	"SFPresetManager.h"
+	"wxsqlite3.h"
+	"wxsqlite3def.h"
+
+1796505330 source:/home/benoit/SDK/wxIndustrialControls/wxSimpleLinearController.cpp
+	"wx/wx.h"
+	"wxSimpleLinearController.h"
+	<wx/event.h>
+	<math.h>
+
+1796978581 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/wx/wxsqlite3.h
+	<wx/arrstr.h>
+	<wx/datetime.h>
+	<wx/dynarray.h>
+	<wx/buffer.h>
+	<wx/hashmap.h>
+	<wx/regex.h>
+	<wx/string.h>
+	"wxsqlite3def.h"
+	"wxsqlite3_version.h"
+	<array>
+	<cstdint>
+	<exception>
+	<memory>
+	<string>
+	<tuple>
+	<type_traits>
+	<utility>
+	<optional>
+
+1594768504 /usr/include/wx-3.0/wx/regex.h
+	"wx/defs.h"
+	"wx/string.h"
+
+1796887925 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/wx/wxsqlite3def.h
+
+1796887925 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/wx/wxsqlite3_version.h
+
+1796887926 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/sqlite3mc_amalgamation.c
+	<windows.h>
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"sqlite_cfg.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<ctype.h>
+	<TargetConditionals.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<unistd.h>
+	<sys/time.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<sys/ioctl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	<Windows.h>
+	<profileapi.h>
+	"tclsqlite.h"
+	"sqlite3rtree.h"
+	<ctype.h>
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<sys/uio.h>
+	<math.h>
+	<stdarg.h>
+	<sys/auxv.h>
+	<asm/hwcap.h>
+	<sys/param.h>
+	<sys/auxv.h>
+	<cpuid.h>
+	<immintrin.h>
+	<intrin.h>
+	<string.h>
+	<stdint.h>
+	<stdio.h>
+	<string.h>
+	<string.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<limits.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<intrin.h>
+	<intrin.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<emmintrin.h>
+	<tmmintrin.h>
+	<emmintrin.h>
+	<stdint.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<emmintrin.h>
+	<immintrin.h>
+	<smmintrin.h>
+	<tmmintrin.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<emmintrin.h>
+	<immintrin.h>
+	<smmintrin.h>
+	<tmmintrin.h>
+	<stdint.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm_neon.h>
+	<stdint.h>
+	<intrin.h>
+	<stddef.h>
+	<stdint.h>
+	<string.h>
+	<stddef.h>
+	<emmintrin.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+	<emscripten.h>
+	<wasi/api.h>
+	<stdlib.h>
+	<windows.h>
+	<errno.h>
+	<fcntl.h>
+	<stdio.h>
+	<stdlib.h>
+	<sys/stat.h>
+	<sys/syscall.h>
+	<unistd.h>
+	<poll.h>
+	<sys/ioctl.h>
+	<CommonCrypto/CommonRandom.h>
+	<string.h>
+	<immintrin.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<wasm_simd128.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<wmmintrin.h>
+	<smmintrin.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<stddef.h>
+	<stdint.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<string.h>
+	<cpu-features.h>
+	<mach/machine.h>
+	<sys/sysctl.h>
+	<sys/types.h>
+	<sys/auxv.h>
+	<intrin.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<wmmintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<immintrin.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<altivec.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<arm64_neon.h>
+	<arm_neon.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<stddef.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<string.h>
+	<stdio.h>
+	<stdint.h>
+	<stddef.h>
+	<limits.h>
+	<stdint.h>
+	<string.h>
+	<string.h>
+	<stdlib.h>
+	<stdio.h>
+	<windows.h>
+	<winbase.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<process.h>
+	<pthread.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<stdint.h>
+	<string.h>
+	<stdlib.h>
+	<windows.h>
+	<stdint.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+	<stdint.h>
+	<stdint.h>
+	<stddef.h>
+	<string.h>
+	<windows.h>
+	<winbase.h>
+	<ctype.h>
+	<math.h>
+	<string.h>
+	<stdio.h>
+	<errno.h>
+	<stdlib.h>
+	<assert.h>
+	<stdint.h>
+	<string.h>
+	<stdlib.h>
+	<assert.h>
+	<stdarg.h>
+	<ctype.h>
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<assert.h>
+	<stdarg.h>
+	<ctype.h>
+	<stdio.h>
+	<math.h>
+	<limits.h>
+	<zlib.h>
+	<quadmath.h>
+	<assert.h>
+	<string.h>
+	<stdarg.h>
+	<unistd.h>
+	<dirent.h>
+	<stdio.h>
+	<string.h>
+	<assert.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<unistd.h>
+	<dirent.h>
+	<utime.h>
+	<sys/time.h>
+	<limits.h>
+	<stdlib.h>
+	<windows.h>
+	<io.h>
+	<stdio.h>
+	<stdlib.h>
+	<errno.h>
+	<limits.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<string.h>
+	<direct.h>
+	<time.h>
+	<errno.h>
+	<assert.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<assert.h>
+	<string.h>
+	<ctype.h>
+	<string.h>
+	<stdlib.h>
+	<stddef.h>
+	<time.h>
+	<assert.h>
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	<sys/stat.h>
+	<sys/utime.h>
+	<sys/utime.h>
+	<sys/utime.h>
+	<utime.h>
+	<utime.h>
+	<utime.h>
+	<zlib.h>
+	<assert.h>
+	<stdio.h>
+	<string.h>
+	<assert.h>
+	<stdint.h>
+	<string.h>
+	<stdlib.h>
+	<stdint.h>
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	"msvc.h"
+	"sqlite_tcl.h"
+	<tcl.h>
+	<errno.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stdint.h>
+	<ctype.h>
+	<signal.h>
+	<unistd.h>
+	<windows.h>
+	<io.h>
+	"qrf.h"
+
+1796966164 source:/home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/wxsqlite3.cpp
+	"wx/wxprec.h"
+	"wx/wx.h"
+	"wx/dynarray.h"
+	"wx/regex.h"
+	"wx/thread.h"
+	"wx/wxsqlite3.h"
+	"wx/wxsqlite3opt.h"
+	"sqlite3mc_config.h"
+	"sqlite3mc_amalgamation.h"
+	<string.h>
+	<assert.h>
+	<new>
+	<utility>
+
+1796887925 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/wx/wxsqlite3opt.h
+
+1796887926 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/sqlite3mc_config.h
+
+1796887926 /home/benoit/MIDI20/Projects/wxApps/wxFluid/Sources/wxsql3/sqlite3mc_amalgamation.h
+	<stdarg.h>
 

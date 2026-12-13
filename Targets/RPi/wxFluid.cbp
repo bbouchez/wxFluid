@@ -44,12 +44,18 @@
 			<Add directory="/home/benoit/SDK/wxIndustrialControls" />
 			<Add directory="../rtmidi-6.0.0" />
 			<Add directory="../rtaudio" />
+			<Add directory="Sources/Forms" />
+			<Add directory="Sources/Forms/Builder" />
+			<Add directory="Sources" />
+			<Add directory="Sources/wxsql3" />
+			<Add directory="Sources/wxsql3/wx" />
 		</Compiler>
 		<Linker>
 			<Add option="`wx-config --libs`" />
 			<Add library="fluidsynth" />
 			<Add library="asound" />
 			<Add library="jack" />
+			<Add library="dl" />
 		</Linker>
 		<Unit filename="../../../../SDK/beb/common_src/CThread.cpp" />
 		<Unit filename="../../../../SDK/beb/common_src/CThread.h" />
@@ -62,6 +68,8 @@
 		<Unit filename="../../../../SDK/wxIndustrialControls/wxAnimKnob.h" />
 		<Unit filename="../../../../SDK/wxIndustrialControls/wxOnOffBitmapButton.cpp" />
 		<Unit filename="../../../../SDK/wxIndustrialControls/wxOnOffBitmapButton.h" />
+		<Unit filename="../../../../SDK/wxIndustrialControls/wxSimpleLinearController.cpp" />
+		<Unit filename="../../../../SDK/wxIndustrialControls/wxSimpleLinearController.h" />
 		<Unit filename="../NetUMP/NetUMP.cpp" />
 		<Unit filename="../NetUMP/NetUMP.h" />
 		<Unit filename="../NetUMP/NetUMP_SessionProtocol.cpp" />
@@ -77,33 +85,35 @@
 		<Unit filename="../rtaudio/RtAudio.h" />
 		<Unit filename="../rtmidi-6.0.0/RtMidi.cpp" />
 		<Unit filename="../rtmidi-6.0.0/RtMidi.h" />
-		<Unit filename="Sources/AudioConfigurationDialog.cpp" />
-		<Unit filename="Sources/AudioConfigurationDialog.h" />
 		<Unit filename="Sources/EngineConfigFile.cpp" />
-		<Unit filename="Sources/MIDIConfigurationDialog.cpp" />
-		<Unit filename="Sources/MIDIConfigurationDialog.h" />
+		<Unit filename="Sources/Forms/AudioConfigurationDialog.cpp" />
+		<Unit filename="Sources/Forms/AudioConfigurationDialog.h" />
+		<Unit filename="Sources/Forms/Builder/ConfigurationForms.cpp" />
+		<Unit filename="Sources/Forms/Builder/ConfigurationForms.h" />
+		<Unit filename="Sources/Forms/Builder/VirtualKeyboardForms.cpp" />
+		<Unit filename="Sources/Forms/Builder/VirtualKeyboardForms.h" />
+		<Unit filename="Sources/Forms/Builder/wxFluidFXControlForms.cpp" />
+		<Unit filename="Sources/Forms/Builder/wxFluidFXControlForms.h" />
+		<Unit filename="Sources/Forms/Builder/wxFluidFontSelectorForm.cpp" />
+		<Unit filename="Sources/Forms/Builder/wxFluidFontSelectorForm.h" />
+		<Unit filename="Sources/Forms/Builder/wxFluidMainForms.cpp" />
+		<Unit filename="Sources/Forms/Builder/wxFluidMainForms.h" />
+		<Unit filename="Sources/Forms/InternalFXControl.cpp" />
+		<Unit filename="Sources/Forms/InternalFXControl.h" />
+		<Unit filename="Sources/Forms/MIDIConfigurationDialog.cpp" />
+		<Unit filename="Sources/Forms/MIDIConfigurationDialog.h" />
+		<Unit filename="Sources/Forms/SFPresetManager.cpp" />
+		<Unit filename="Sources/Forms/SFPresetManager.h" />
+		<Unit filename="Sources/Forms/VirtualKeyboard.cpp" />
+		<Unit filename="Sources/Forms/VirtualKeyboard.h" />
+		<Unit filename="Sources/Forms/wxFluidMainFrame.cpp" />
+		<Unit filename="Sources/Forms/wxFluidMainFrame.h" />
 		<Unit filename="Sources/PresetConfigFile.cpp" />
-		<Unit filename="Sources/PropertiesForm.cpp" />
-		<Unit filename="Sources/PropertiesForm.h" />
-		<Unit filename="Sources/SFPresetManager.cpp" />
-		<Unit filename="Sources/SFPresetManager.h" />
 		<Unit filename="Sources/SynthClass.cpp" />
 		<Unit filename="Sources/SynthClass.h" />
-		<Unit filename="Sources/VirtualKeyboard.cpp" />
-		<Unit filename="Sources/VirtualKeyboard.h" />
-		<Unit filename="Sources/VirtualKeyboardForms.cpp" />
-		<Unit filename="Sources/VirtualKeyboardForms.h" />
 		<Unit filename="Sources/wxFluidApp.cpp" />
 		<Unit filename="Sources/wxFluidApp.h" />
 		<Unit filename="Sources/wxFluidAppConfig.h" />
-		<Unit filename="Sources/wxFluidControllersForm.cpp" />
-		<Unit filename="Sources/wxFluidControllersForm.h" />
-		<Unit filename="Sources/wxFluidFontSelectorForm.cpp" />
-		<Unit filename="Sources/wxFluidFontSelectorForm.h" />
-		<Unit filename="Sources/wxFluidMainForms.cpp" />
-		<Unit filename="Sources/wxFluidMainForms.h" />
-		<Unit filename="Sources/wxFluidMainFrame.cpp" />
-		<Unit filename="Sources/wxFluidMainFrame.h" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
